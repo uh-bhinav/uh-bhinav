@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="#1D130A"/></linearGradient>
+ <linearGradient id="or" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF3D00"/></linearGradient>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6A00" stop-opacity=".15"/><stop offset="1" stop-color="#FF3D00" stop-opacity=".8"/></linearGradient>
+<style>
+.fu{animation:fu .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.fi{animation:fi .8s ease-out both}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.lit{animation:lit .5s ease-out both}
+@keyframes lit{from{stroke:#2E2E2E;fill:#171717}to{stroke:#FF6B00;fill:#1E140C}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.drift{animation:drift 16s linear infinite}
+.drift2{animation:drift 24s linear infinite reverse}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+.shine{animation:shine 3.2s ease-in-out 1.5s infinite}
+@keyframes shine{0%,70%{opacity:0}80%{opacity:.9}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<clipPath id="r"><rect width="1200" height="260" rx="18"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="1200" height="260" fill="url(#bg)"/>
+<g class="drift2"><path d="M0 260 L0 216.5 L20 218.5 L40 220.0 L60 220.8 L80 221.0 L100 220.4 L120 219.1 L140 217.3 L160 214.9 L180 212.1 L200 208.9 L220 205.6 L240 202.3 L260 199.0 L280 196.1 L300 193.5 L320 191.5 L340 190.0 L360 189.2 L380 189.0 L400 189.6 L420 190.9 L440 192.7 L460 195.1 L480 197.9 L500 201.1 L520 204.4 L540 207.7 L560 211.0 L580 213.9 L600 216.5 L620 218.5 L640 220.0 L660 220.8 L680 221.0 L700 220.4 L720 219.1 L740 217.3 L760 214.9 L780 212.1 L800 208.9 L820 205.6 L840 202.3 L860 199.0 L880 196.1 L900 193.5 L920 191.5 L940 190.0 L960 189.2 L980 189.0 L1000 189.6 L1020 190.9 L1040 192.7 L1060 195.1 L1080 197.9 L1100 201.1 L1120 204.4 L1140 207.7 L1160 211.0 L1180 213.9 L1200 216.5 L1220 218.5 L1240 220.0 L1260 220.8 L1280 221.0 L1300 220.4 L1320 219.1 L1340 217.3 L1360 214.9 L1380 212.1 L1400 208.9 L1420 205.6 L1440 202.3 L1460 199.0 L1480 196.1 L1500 193.5 L1520 191.5 L1540 190.0 L1560 189.2 L1580 189.0 L1600 189.6 L1620 190.9 L1640 192.7 L1660 195.1 L1680 197.9 L1700 201.1 L1720 204.4 L1740 207.7 L1760 211.0 L1780 213.9 L1800 216.5 L1820 218.5 L1840 220.0 L1860 220.8 L1880 221.0 L1900 220.4 L1920 219.1 L1940 217.3 L1960 214.9 L1980 212.1 L2000 208.9 L2020 205.6 L2040 202.3 L2060 199.0 L2080 196.1 L2100 193.5 L2120 191.5 L2140 190.0 L2160 189.2 L2180 189.0 L2200 189.6 L2220 190.9 L2240 192.7 L2260 195.1 L2280 197.9 L2300 201.1 L2320 204.4 L2340 207.7 L2360 211.0 L2380 213.9 L2400 216.5 L2400 260 Z" fill="url(#fade)" opacity=".55"/></g>
+<g class="drift"><path d="M0 260 L0 232.0 L20 235.4 L40 238.5 L60 240.9 L80 242.5 L100 243.0 L120 242.5 L140 240.9 L160 238.5 L180 235.4 L200 232.0 L220 228.6 L240 225.5 L260 223.1 L280 221.5 L300 221.0 L320 221.5 L340 223.1 L360 225.5 L380 228.6 L400 232.0 L420 235.4 L440 238.5 L460 240.9 L480 242.5 L500 243.0 L520 242.5 L540 240.9 L560 238.5 L580 235.4 L600 232.0 L620 228.6 L640 225.5 L660 223.1 L680 221.5 L700 221.0 L720 221.5 L740 223.1 L760 225.5 L780 228.6 L800 232.0 L820 235.4 L840 238.5 L860 240.9 L880 242.5 L900 243.0 L920 242.5 L940 240.9 L960 238.5 L980 235.4 L1000 232.0 L1020 228.6 L1040 225.5 L1060 223.1 L1080 221.5 L1100 221.0 L1120 221.5 L1140 223.1 L1160 225.5 L1180 228.6 L1200 232.0 L1220 235.4 L1240 238.5 L1260 240.9 L1280 242.5 L1300 243.0 L1320 242.5 L1340 240.9 L1360 238.5 L1380 235.4 L1400 232.0 L1420 228.6 L1440 225.5 L1460 223.1 L1480 221.5 L1500 221.0 L1520 221.5 L1540 223.1 L1560 225.5 L1580 228.6 L1600 232.0 L1620 235.4 L1640 238.5 L1660 240.9 L1680 242.5 L1700 243.0 L1720 242.5 L1740 240.9 L1760 238.5 L1780 235.4 L1800 232.0 L1820 228.6 L1840 225.5 L1860 223.1 L1880 221.5 L1900 221.0 L1920 221.5 L1940 223.1 L1960 225.5 L1980 228.6 L2000 232.0 L2020 235.4 L2040 238.5 L2060 240.9 L2080 242.5 L2100 243.0 L2120 242.5 L2140 240.9 L2160 238.5 L2180 235.4 L2200 232.0 L2220 228.6 L2240 225.5 L2260 223.1 L2280 221.5 L2300 221.0 L2320 221.5 L2340 223.1 L2360 225.5 L2380 228.6 L2400 232.0 L2400 260 Z" fill="url(#or)" opacity=".92"/></g>
+</g>
+<rect class="fi" x="64" y="62" width="6" height="86" rx="3" fill="url(#or)"/>
+<g class="fu"><text x="92" y="108" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="50" font-weight="700" fill="#FFFFFF" letter-spacing=".5">Abhinav Gurkar</text></g>
+<g class="fu" style="animation-delay:0.25s"><text x="94" y="146" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="url(#or)" letter-spacing="1">BACKEND &amp; AI ENGINEER</text></g>
+<g class="fu" style="animation-delay:0.50s"><text x="94" y="178" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#B8B8B8">Distributed Systems  ·  MLOps  ·  LLM Agents  ·  Computer Vision</text></g>
+</svg>
