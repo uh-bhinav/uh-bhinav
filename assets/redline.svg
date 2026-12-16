@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-labelledby="t d">
+<title id="t">RedLine: release-reliability platform</title><desc id="d">A pull request flows through 393 unit and integration tests, an ML model validation gate (LLM-as-judge), Blast Radius change-impact risk scoring, then SHA-tagged Docker deploys to Azure with automatic rollback. FastAPI microservices, Kafka (Redpanda), PostgreSQL, Redis, ClickHouse, GitHub Actions, Kubernetes (Helm, KEDA).</desc>
+<defs><filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+<clipPath id="cl"><rect width="880" height="290" rx="18"/></clipPath>
+<linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".3" stop-color="#fff" stop-opacity=".015"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8955A"/><stop offset="1" stop-color="#C9773F"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8955A" stop-opacity=".35"/><stop offset="1" stop-color="#E8955A" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,"SF Mono",Consolas,monospace}
+.a1{animation:a1 26s ease-in-out infinite alternate}.a2{animation:a2 32s ease-in-out infinite alternate}.a3{animation:a3 21s ease-in-out infinite alternate}
+@keyframes a1{to{transform:translate(140px,24px)}}@keyframes a2{to{transform:translate(-160px,-14px)}}@keyframes a3{to{transform:translate(-60px,30px)}}
+.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) both}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.flow{animation:flow 1.1s linear infinite}@keyframes flow{to{stroke-dashoffset:-9}}
+.lit{animation:lit 7s ease-in-out infinite}@keyframes lit{0%,100%{stroke-opacity:.16;fill-opacity:.035}8%,22%{stroke-opacity:.85;fill-opacity:.11}34%{stroke-opacity:.16;fill-opacity:.035}}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.6s cubic-bezier(.22,1,.36,1) both}@keyframes grow{from{transform:scaleX(0)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite}@keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+.shine{animation:shine 5s ease-in-out infinite}@keyframes shine{0%,100%{stroke-opacity:.35}50%{stroke-opacity:.9}}
+.draw{animation:draw 2.4s cubic-bezier(.22,1,.36,1) both}@keyframes draw{from{stroke-dashoffset:2000}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<rect width="880" height="290" rx="18" fill="#0D0B0A"/>
+<g clip-path="url(#cl)"><g filter="url(#bl)">
+<ellipse class="a1" cx="160" cy="20" rx="240" ry="100" fill="#C2410C" fill-opacity=".26"/>
+<ellipse class="a2" cx="740" cy="290" rx="270" ry="110" fill="#7C2D12" fill-opacity=".42"/>
+<ellipse class="a3" cx="560" cy="10" rx="160" ry="70" fill="#D97706" fill-opacity=".10"/>
+</g></g>
+<rect width="880" height="290" rx="18" fill="url(#hl)"/>
+<rect x=".5" y=".5" width="879" height="289" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<g class="rise" style="animation-delay:0.00s"><text class="mono" x="44" y="46" font-size="11" letter-spacing="1.6" fill="#E8955A">FLAGSHIP  ·  CI/CD  ·  MLOPS</text></g><g class="rise" style="animation-delay:0.07s"><text x="44" y="80" font-size="26" font-weight="700" fill="#EFE9E3" letter-spacing="-.3">RedLine</text></g><g class="rise" style="animation-delay:0.14s"><text x="44" y="106" font-size="14" fill="#C4BAB0">Blocks bad code and bad model behaviour before production, then deploys itself to Azure.</text></g>
+<line class="flow" x1="187" y1="161.0" x2="204" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+<line class="flow" x1="350" y1="161.0" x2="367" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+<line class="flow" x1="513" y1="161.0" x2="530" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+<line class="flow" x1="676" y1="161.0" x2="693" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+<g class="rise" style="animation-delay:0.21s"><rect class="lit" style="animation-delay:0.00s" x="44" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="58" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Pull request</text><text x="58" y="176" font-size="11.5" fill="#8F857C">feature → dev → main</text></g>
+<g class="rise" style="animation-delay:0.28s"><rect class="lit" style="animation-delay:0.77s" x="207" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="221" y="157" font-size="14" font-weight="600" fill="#EFE9E3">393 tests</text><text x="221" y="176" font-size="11.5" fill="#8F857C">unit + integration</text></g>
+<g class="rise" style="animation-delay:0.35s"><rect class="lit" style="animation-delay:1.54s" x="370" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="384" y="157" font-size="14" font-weight="600" fill="#EFE9E3">ML gate</text><text x="384" y="176" font-size="11.5" fill="#8F857C">LLM-as-judge eval</text></g>
+<g class="rise" style="animation-delay:0.42s"><rect class="lit" style="animation-delay:2.31s" x="533" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="547" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Blast Radius</text><text x="547" y="176" font-size="11.5" fill="#8F857C">risk score 0–100</text></g>
+<g class="rise" style="animation-delay:0.49s"><rect class="lit" style="animation-delay:3.08s" x="696" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="710" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Deploy</text><text x="710" y="176" font-size="11.5" fill="#8F857C">Azure · auto-rollback</text></g>
+<g class="rise" style="animation-delay:0.63s"><text x="44.0" y="244" font-size="24" font-weight="700" fill="#E8955A">393</text><text x="44.0" y="264" font-size="12" fill="#8F857C">automated tests</text></g>
+<line x1="228.0" y1="222" x2="228.0" y2="258" stroke="#fff" stroke-opacity=".10"/>
+<g class="rise" style="animation-delay:0.70s"><text x="242.0" y="244" font-size="24" font-weight="700" fill="#E8955A">7</text><text x="242.0" y="264" font-size="12" fill="#8F857C">CI/CD pipeline jobs</text></g>
+<line x1="426.0" y1="222" x2="426.0" y2="258" stroke="#fff" stroke-opacity=".10"/>
+<g class="rise" style="animation-delay:0.77s"><text x="440.0" y="244" font-size="24" font-weight="700" fill="#E8955A">14</text><text x="440.0" y="264" font-size="12" fill="#8F857C">containers in production</text></g>
+<line x1="624.0" y1="222" x2="624.0" y2="258" stroke="#fff" stroke-opacity=".10"/>
+<g class="rise" style="animation-delay:0.84s"><text x="638.0" y="244" font-size="24" font-weight="700" fill="#E8955A">0–100</text><text x="638.0" y="264" font-size="12" fill="#8F857C">risk score on every PR</text></g>
+</svg>
