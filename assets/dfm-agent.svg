@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-labelledby="t d">
-<title id="t">DfM Agent: design-for-manufacturability analysis, 2nd place at the Bosch hackathon</title><desc id="d">Reads exact STEP CAD (B-Rep) geometry of injection-molded automotive parts, optimises the mold pull direction, detects undercuts, generates the parting line and splits core and cavity. pythonOCC/OpenCascade, FastAPI, React, Three.js, PDF/STEP export, LLM tool-calling agent.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" aria-labelledby="t d">
+<title id="t">DfM Agent: design-for-manufacturability analysis, 2nd place at the Bosch hackathon</title><desc id="d">A mold cross-section: cavity and core halves open along the generated parting line in the optimal pull direction, and an undercut that would lock the part is flagged. Works on exact STEP CAD (B-Rep) geometry of injection-molded automotive parts. pythonOCC/OpenCascade, FastAPI, React, Three.js 3D viewer, PDF/STEP export, LLM tool-calling agent.</desc>
 <defs><filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
 <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
-<clipPath id="cl"><rect width="880" height="276" rx="18"/></clipPath>
+<clipPath id="cl"><rect width="880" height="306" rx="18"/></clipPath>
 <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".3" stop-color="#fff" stop-opacity=".015"/></linearGradient>
 <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8955A"/><stop offset="1" stop-color="#C9773F"/></linearGradient>
 <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8955A" stop-opacity=".35"/><stop offset="1" stop-color="#E8955A" stop-opacity="0"/></linearGradient>
@@ -18,29 +18,29 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.mono{font-
 .shine{animation:shine 5s ease-in-out infinite}@keyframes shine{0%,100%{stroke-opacity:.35}50%{stroke-opacity:.9}}
 .draw{animation:draw 2.4s cubic-bezier(.22,1,.36,1) both}@keyframes draw{from{stroke-dashoffset:2000}to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
-</style></defs>
-<rect width="880" height="276" rx="18" fill="#0D0B0A"/>
+</style><style>.cav{animation:cav 4s ease-in-out infinite alternate}@keyframes cav{0%,25%{transform:translateY(0)}75%,100%{transform:translateY(-26px)}}.cor{animation:cor 4s ease-in-out infinite alternate}@keyframes cor{0%,25%{transform:translateY(0)}75%,100%{transform:translateY(26px)}}.step{animation:step 6s ease-in-out infinite}@keyframes step{0%,100%{fill-opacity:.35}10%,26%{fill-opacity:1}}</style></defs>
+<rect width="880" height="306" rx="18" fill="#0D0B0A"/>
 <g clip-path="url(#cl)"><g filter="url(#bl)">
 <ellipse class="a1" cx="160" cy="20" rx="240" ry="100" fill="#C2410C" fill-opacity=".26"/>
-<ellipse class="a2" cx="740" cy="276" rx="270" ry="110" fill="#7C2D12" fill-opacity=".42"/>
+<ellipse class="a2" cx="740" cy="306" rx="270" ry="110" fill="#7C2D12" fill-opacity=".42"/>
 <ellipse class="a3" cx="560" cy="10" rx="160" ry="70" fill="#D97706" fill-opacity=".10"/>
 </g></g>
-<rect width="880" height="276" rx="18" fill="url(#hl)"/>
-<rect x=".5" y=".5" width="879" height="275" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".12"/>
-<g class="rise" style="animation-delay:0.00s"><text class="mono" x="44" y="46" font-size="11" letter-spacing="1.6" fill="#E8955A">2ND PLACE  ·  BOSCH HACKATHON</text></g><g class="rise" style="animation-delay:0.07s"><text x="44" y="80" font-size="26" font-weight="700" fill="#EFE9E3" letter-spacing="-.3">DfM Agent</text></g><g class="rise" style="animation-delay:0.14s"><text x="44" y="106" font-size="14" fill="#C4BAB0">Design-for-manufacturability analysis of real STEP CAD files for injection-molded parts.</text></g>
-<g class="rise" style="animation-delay:0.21s"><circle cx="792" cy="70" r="34" fill="#fff" fill-opacity=".04"/><circle class="shine" cx="792" cy="70" r="34" fill="none" stroke="#E8955A" stroke-width="2"/><text x="792" y="72" text-anchor="middle" font-size="20" font-weight="800" fill="#E8955A">2nd</text><text class="mono" x="792" y="88" text-anchor="middle" font-size="8.5" letter-spacing="1.2" fill="#8F857C">PLACE</text></g>
-<line class="flow" x1="187" y1="161.0" x2="204" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
-<line class="flow" x1="350" y1="161.0" x2="367" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
-<line class="flow" x1="513" y1="161.0" x2="530" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
-<line class="flow" x1="676" y1="161.0" x2="693" y2="161.0" stroke="#E8955A" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
-<g class="rise" style="animation-delay:0.21s"><rect class="lit" style="animation-delay:0.00s" x="44" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="58" y="157" font-size="14" font-weight="600" fill="#EFE9E3">STEP CAD file</text><text x="58" y="176" font-size="11.5" fill="#8F857C">exact B-Rep geometry</text></g>
-<g class="rise" style="animation-delay:0.28s"><rect class="lit" style="animation-delay:0.77s" x="207" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="221" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Pull direction</text><text x="221" y="176" font-size="11.5" fill="#8F857C">optimised</text></g>
-<g class="rise" style="animation-delay:0.35s"><rect class="lit" style="animation-delay:1.54s" x="370" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="384" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Undercuts</text><text x="384" y="176" font-size="11.5" fill="#8F857C">detected</text></g>
-<g class="rise" style="animation-delay:0.42s"><rect class="lit" style="animation-delay:2.31s" x="533" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="547" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Parting line</text><text x="547" y="176" font-size="11.5" fill="#8F857C">generated</text></g>
-<g class="rise" style="animation-delay:0.49s"><rect class="lit" style="animation-delay:3.08s" x="696" y="132" width="140" height="58" rx="11" fill="#E8955A" fill-opacity=".035" stroke="#E8955A" stroke-opacity=".16" stroke-width="1.3"/><text x="710" y="157" font-size="14" font-weight="600" fill="#EFE9E3">Core / cavity</text><text x="710" y="176" font-size="11.5" fill="#8F857C">split + export</text></g>
-<g class="rise" style="animation-delay:0.70s"><rect x="44" y="222" width="181" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="134.3" y="239" text-anchor="middle" font-size="12" fill="#C4BAB0">pythonOCC / OpenCascade</text></g>
-<g class="rise" style="animation-delay:0.77s"><rect x="232.56" y="222" width="73" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="269.1" y="239" text-anchor="middle" font-size="12" fill="#C4BAB0">FastAPI</text></g>
-<g class="rise" style="animation-delay:0.84s"><rect x="313.6" y="222" width="134" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="380.4" y="239" text-anchor="middle" font-size="12" fill="#C4BAB0">React · Three.js</text></g>
-<g class="rise" style="animation-delay:0.91s"><rect x="455.12" y="222" width="140" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="525.2" y="239" text-anchor="middle" font-size="12" fill="#C4BAB0">PDF / STEP export</text></g>
-<g class="rise" style="animation-delay:0.98s"><rect x="603.36" y="222" width="174" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="690.3" y="239" text-anchor="middle" font-size="12" fill="#C4BAB0">LLM tool-calling agent</text></g>
+<rect width="880" height="306" rx="18" fill="url(#hl)"/>
+<rect x=".5" y=".5" width="879" height="305" rx="17.5" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<g class="rise"><text class="mono" x="44" y="46" text-anchor="start" font-size="11" letter-spacing="1.6" fill="#E8955A">2ND PLACE  ·  BOSCH HACKATHON</text></g>
+<g class="rise" style="animation-delay:0.07s"><text x="44" y="80" font-size="26" font-weight="700" fill="#EFE9E3" letter-spacing="-.3">DfM Agent</text></g>
+<g class="rise" style="animation-delay:0.14s"><text x="44" y="106" font-size="14" fill="#C4BAB0">Checks whether a plastic part can be molded,</text></g>
+<g class="rise" style="animation-delay:0.21s"><text x="44" y="126" font-size="14" fill="#C4BAB0">straight from its exact STEP CAD geometry.</text></g>
+<g class="rise" style="animation-delay:0.21s"><circle cx="78" cy="178" r="30" fill="#fff" fill-opacity=".04"/><circle class="shine" cx="78" cy="178" r="30" fill="none" stroke="#E8955A" stroke-width="2"/><text x="78" y="182" text-anchor="middle" font-size="18" font-weight="800" fill="#E8955A">2nd</text><text class="mono" x="78" y="196" text-anchor="middle" font-size="8" letter-spacing="1.1" fill="#8F857C">PLACE</text></g>
+<g class="rise" style="animation-delay:0.28s"><text class="mono step" style="animation-delay:0.0s" x="128" y="164" font-size="11" fill="#E8955A">01</text><text x="154" y="164" font-size="13" fill="#C4BAB0">Find pull direction</text></g>
+<g class="rise" style="animation-delay:0.35s"><text class="mono step" style="animation-delay:1.5s" x="128" y="190" font-size="11" fill="#E8955A">02</text><text x="154" y="190" font-size="13" fill="#C4BAB0">Detect undercuts</text></g>
+<g class="rise" style="animation-delay:0.42s"><text class="mono step" style="animation-delay:3.0s" x="128" y="216" font-size="11" fill="#E8955A">03</text><text x="154" y="216" font-size="13" fill="#C4BAB0">Generate parting line</text></g>
+<g class="rise" style="animation-delay:0.49s"><text class="mono step" style="animation-delay:4.5s" x="128" y="242" font-size="11" fill="#E8955A">04</text><text x="154" y="242" font-size="13" fill="#C4BAB0">Split core / cavity</text></g>
+<g class="rise" style="animation-delay:0.56s"><text class="mono" x="128" y="272" text-anchor="start" font-size="10" letter-spacing="0.3" fill="#8F857C">pythonOCC · FastAPI · React + Three.js</text></g>
+<g class="cav"><rect x="466" y="80" width="300" height="96" rx="8" fill="#3A2C22" fill-opacity=".85" stroke="#fff" stroke-opacity=".10"/><text class="mono" x="478" y="98" text-anchor="start" font-size="9.5" letter-spacing="1.2" fill="#8F857C">CAVITY</text></g>
+<g class="cor"><rect x="466" y="176" width="300" height="86" rx="8" fill="#3A2C22" fill-opacity=".6" stroke="#fff" stroke-opacity=".10"/><rect x="546" y="142" width="140" height="34" fill="#3A2C22" fill-opacity=".6"/><text class="mono" x="478" y="248" text-anchor="start" font-size="9.5" letter-spacing="1.2" fill="#8F857C">CORE</text></g>
+<path d="M526 176 V124 H706 V154 h16 v10 h-16 V176 H686 V142 H546 V176 Z" fill="#E8955A" fill-opacity=".22" stroke="#E8955A" stroke-width="1.6" stroke-linejoin="round"/>
+<line class="flow" x1="452" y1="176" x2="780" y2="176" stroke="#E8955A" stroke-width="1.6" stroke-dasharray="3 6"/><text class="mono" x="448" y="180" text-anchor="end" font-size="9.5" letter-spacing="0.3" fill="#8F857C">parting line</text>
+<circle cx="714" cy="159" r="11" fill="none" stroke="#E8955A" stroke-width="1.4"/><circle class="pulse" cx="714" cy="159" r="11" fill="none" stroke="#E8955A" stroke-width="1.4"/><path d="M726 151 L774 124" stroke="#E8955A" stroke-opacity=".6"/><text class="mono" x="776" y="120" text-anchor="start" font-size="9.5" letter-spacing="0.3" fill="#C4BAB0">undercut</text>
+<path d="M852 146 V84 m-6 10 l6 -10 l6 10" fill="none" stroke="#8F857C" stroke-width="1.6" stroke-linecap="round"/><path d="M852 206 V260 m-6 -10 l6 10 l6 -10" fill="none" stroke="#8F857C" stroke-width="1.6" stroke-linecap="round"/><text class="mono" x="852" y="280" text-anchor="middle" font-size="9.5" letter-spacing="0.3" fill="#8F857C">pull</text>
 </svg>

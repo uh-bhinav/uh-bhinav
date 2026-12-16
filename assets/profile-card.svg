@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="246" viewBox="0 0 880 246" role="img" aria-labelledby="t d">
-<title id="t">Abhinav Gurkar (uh-bhinav)</title><desc id="d">Backend and AI engineer in Bangalore, India. Builds distributed backends that ship machine learning to production. Python, FastAPI, Kafka, PostgreSQL, Docker, Kubernetes, PyTorch. Open to full-time roles.</desc>
+<title id="t">Abhinav Gurkar (uh-bhinav)</title><desc id="d">Backend and AI engineer in Bangalore, India. Builds distributed backends that ship machine learning to production. Python, FastAPI, Kafka, PostgreSQL, Docker, Kubernetes, PyTorch.</desc>
 <defs><filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
 <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
 <clipPath id="cl"><rect width="880" height="246" rx="18"/></clipPath>
@@ -41,10 +41,5 @@ text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.mono{font-
 <g class="rise" style="animation-delay:0.63s"><rect x="368.16" y="198" width="66" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="401.3" y="215" text-anchor="middle" font-size="12" fill="#C4BAB0">Docker</text></g>
 <g class="rise" style="animation-delay:0.70s"><rect x="442.48" y="198" width="93" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="489.1" y="215" text-anchor="middle" font-size="12" fill="#C4BAB0">Kubernetes</text></g>
 <g class="rise" style="animation-delay:0.77s"><rect x="543.6800000000001" y="198" width="73" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".16"/><text x="580.2" y="215" text-anchor="middle" font-size="12" fill="#C4BAB0">PyTorch</text></g>
-<g class="rise" style="animation-delay:0.28s">
-<rect x="676" y="52" width="160" height="62" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".12"/>
-<circle cx="700" cy="83" r="5" fill="#E8955A"/><circle class="pulse" cx="700" cy="83" r="5" fill="none" stroke="#E8955A" stroke-width="2"/>
-<text class="mono" x="716" y="76" font-size="10.5" letter-spacing="1.4" fill="#8F857C">OPEN TO</text>
-<text x="716" y="97" font-size="14" font-weight="600" fill="#EFE9E3">Full-time roles</text></g>
 
 </svg>

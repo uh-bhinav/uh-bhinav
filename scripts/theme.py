@@ -28,7 +28,7 @@ text{{font-family:{FONT}}}.mono{{font-family:{MONO}}}
 def esc(s):
     return html.escape(str(s))
 
-def frame(h, title, desc, body):
+def frame(h, title, desc, body, css=""):
     """Glass card: base, three blurred drifting glows, top highlight, hairline border."""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img" aria-labelledby="t d">
 <title id="t">{esc(title)}</title><desc id="d">{esc(desc)}</desc>
@@ -38,7 +38,7 @@ def frame(h, title, desc, body):
 <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".3" stop-color="#fff" stop-opacity=".015"/></linearGradient>
 <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{ACCENT}"/><stop offset="1" stop-color="{ACCENT_DIM}"/></linearGradient>
 <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".35"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></linearGradient>
-{STYLE}</defs>
+{STYLE}{"<style>" + css + "</style>" if css else ""}</defs>
 <rect width="{W}" height="{h}" rx="18" fill="#0D0B0A"/>
 <g clip-path="url(#cl)"><g filter="url(#bl)">
 <ellipse class="a1" cx="160" cy="20" rx="240" ry="100" fill="#C2410C" fill-opacity=".26"/>
